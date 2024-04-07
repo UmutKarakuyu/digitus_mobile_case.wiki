@@ -1,0 +1,1 @@
+<img width="414" alt="image" src="https://github.com/UmutKarakuyu/digitus_mobile_case/assets/77680116/a7a32e10-bbb6-4eeb-9e42-faca6f1ab850">
